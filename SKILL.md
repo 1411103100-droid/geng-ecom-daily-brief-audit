@@ -2,15 +2,18 @@
 name: 耿志勇电商日报独立复核第二双眼睛
 slug: geng-ecom-daily-brief-audit
 displayName: 耿志勇电商日报独立复核第二双眼睛
-version: 1.0.0
+version: 1.0.1
 summary: 电商每日经营简报的四查独立复核流程：口径回源、数字重算、漏报异常扫描、结论依据强关联与就地修正留痕。
 description: >-
   日报审查、简报复核、第二双眼睛、数据回源核验、口径有没有错、利润扣没扣退款、环比与同期比对不对、表头和数据错位、漏报异常怎么扫、占比分子分母、行动责任人唯一性、日报发布前自检。用户说「复核这份日报」「检查一下简报」「数字对不对」「发之前把关」时自动调用。
   不触发：与电商无关的通用文书、纯财务审计、单句闲聊。
   作者微信号 MingJian_161。
-tags: [电商运营, 日报复核, 数据校验, 口径核对, 经营分析]
+
 license: MIT
-category: data-analysis
+tags: [电商运营, 电商, 日报复核, 经营分析, 数据校验, 口径核对, 简报审查, 数据回源, 利润核对, daily report, audit]
+category: business-ops
+subCategories: [biz-ecommerce, biz-growth, biz-sop]
+iconUrl: https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/878113/d466e5b8133242c699a6711610050102.png
 ---
 
 ## 一、什么时候自动调用
